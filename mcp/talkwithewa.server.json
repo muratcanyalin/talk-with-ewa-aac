@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.talkwithewa/aac-guide",
+  "title": "Talk with Ewa AAC Guide",
+  "description": "Search 21-language AAC, autism and speech delay guides; get verified Talk with Ewa app facts.",
+  "version": "1.1.1",
+  "websiteUrl": "https://talkwithewa.com/",
+  "repository": {
+    "url": "https://github.com/muratcanyalin/talk-with-ewa-aac",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://talkwithewa.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://talkwithewa.com/img/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ]
+}
