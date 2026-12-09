@@ -7,7 +7,7 @@
 - Cards and card voices in 21 languages.
 - A communication tool, not therapy or medical treatment.
 
-Website: https://talkwithewa.com · Stores: [Amazon Appstore](https://www.amazon.com/dp/B0HDLP921Y) (live); Google Play and App Store coming soon. Live store list: https://talkwithewa.com/magazalar.json
+Website: https://talkwithewa.com · Stores: [Google Play](https://play.google.com/store/apps/details?id=com.talkwithewa) (live, public since 2026-12-08) and [Amazon Appstore](https://www.amazon.com/dp/B0HDLP921Y) (live); App Store (iOS) in review. The earlier closed test has ended. Live store list: https://talkwithewa.com/magazalar.json
 
 Made by [KKTC Özel Eğitim](https://kktcozelegitim.com), a special education centre focused on autism.
 
