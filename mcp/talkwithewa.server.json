@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.talkwithewa/aac-guide",
-  "title": "Talk with Ewa AAC Guide",
-  "description": "Search 21-language AAC, autism and speech delay guides; get verified Talk with Ewa app facts.",
-  "version": "1.1.1",
+  "title": "Talk with Ewa: AAC Speech App for Nonverbal Kids",
+  "description": "AAC speech app for nonverbal kids, autism & speech delay: picture cards, 21 languages, offline.",
+  "version": "1.2.0",
   "websiteUrl": "https://talkwithewa.com/",
   "repository": {
     "url": "https://github.com/muratcanyalin/talk-with-ewa-aac",

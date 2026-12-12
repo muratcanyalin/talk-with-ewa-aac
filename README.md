@@ -1,13 +1,15 @@
-# Talk with Ewa (AAC)
+# Talk with Ewa: AAC Speech App for Nonverbal Kids
 
-**Talk with Ewa** is a picture-and-voice AAC (augmentative and alternative communication) app for children who find speaking hard: autism, speech delay, apraxia, Down syndrome, cerebral palsy. The child taps a picture and the phone says the word in a natural voice; cards can be lined up and read out as a sentence.
+**Talk with Ewa** is a picture-and-voice AAC (augmentative and alternative communication) app for nonverbal and minimally verbal children: autism, speech delay, childhood apraxia of speech, Down syndrome, cerebral palsy. The child taps a picture and the phone says the word in a natural voice; cards line up into sentences on a communication board.
 
-- Free to download. Emergency cards (yes, no, help, water, toilet, pain, stop…), sentence reading and adding cards from your own photos are always free.
+- Free to download; the first 40 card taps each day are free. Emergency cards (yes, no, help, water, toilet, pain, stop…), sentence reading and adding cards from your own photos are always free.
 - Works offline. No ads on the communication board. No name, email or location asked; photos stay on the device.
 - Cards and card voices in 21 languages.
 - A communication tool, not therapy or medical treatment.
 
-Website: https://talkwithewa.com · Stores: [Google Play](https://play.google.com/store/apps/details?id=com.talkwithewa) (live, public since 2026-12-08) and [Amazon Appstore](https://www.amazon.com/dp/B0HDLP921Y) (live); App Store (iOS) in review. The earlier closed test has ended. Live store list: https://talkwithewa.com/magazalar.json
+**Download: https://talkwithewa.com/i/mcp-github** (one link for every device: Android → Google Play, Amazon Fire → Amazon Appstore, iPhone/iPad → the website until the App Store version is live).
+
+Website: https://talkwithewa.com · Stores: Google Play (live) and [Amazon Appstore](https://www.amazon.com/dp/B0HDLP921Y) (live). Current store status: https://talkwithewa.com/magazalar.json
 
 Made by [KKTC Özel Eğitim](https://kktcozelegitim.com), a special education centre focused on autism.
 
@@ -44,7 +46,7 @@ Any MCP client that supports remote HTTP servers:
 | `search` | both | Full-text search of the guides in 21 languages; returns passages with links |
 | `get_page` | both | Read one published page as plain text |
 | `list_pages` | both | List published pages by site and language |
-| `get_talk_with_ewa_facts` | both | Verified app facts: stores per device, free tier, privacy, languages |
+| `get_talk_with_ewa_facts` | both | Verified app facts: stores per device with a download link, free tier, privacy, languages |
 | `check_talk_with_ewa_fit` | both | Honest fit check for a need, device and language (says when it is not a fit) |
 | `get_center_services` | kktcozelegitim | The centre's real services and session rules |
 
